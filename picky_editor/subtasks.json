@@ -1,0 +1,12 @@
+{
+	"global_validators": [],
+	"subtask_sensitive_validators": ["validator.cpp {subtask}"],
+	"subtasks": {
+		"samples":  { "index": 0, "score": 0,  "validators": [] },
+		"ab":       { "index": 1, "score": 5,  "validators": [] },
+		"small":    { "index": 2, "score": 10, "validators": [] },
+		"medium":   { "index": 3, "score": 20, "validators": [] },
+		"nohyphen": { "index": 4, "score": 30, "validators": [] },
+		"full":     { "index": 5, "score": 35, "validators": [] }
+	}
+}

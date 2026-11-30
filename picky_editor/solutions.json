@@ -1,0 +1,14 @@
+{
+	"model.cpp":        { "verdict": "model_solution" },
+	"correct_sqrt.cpp": { "verdict": "correct" },
+	"brute.cpp":        { "verdict": "time_limit", "except": { "samples": "correct", "ab": "correct", "small": "correct" } },
+	"part_s1.cpp":      { "verdict": "incorrect", "except": { "ab": "correct" } },
+	"part_quad.cpp":    { "verdict": "time_limit", "except": { "samples": "correct", "ab": "correct", "small": "correct", "medium": "correct" } },
+	"part_nohyph.cpp":  { "verdict": "incorrect", "except": { "nohyphen": "correct" } },
+	"tle_map.cpp":      { "verdict": "time_limit", "except": { "samples": "correct", "ab": "correct", "small": "correct", "medium": "correct" } },
+	"wa_short.cpp":     { "verdict": "incorrect", "except": { "samples": "correct", "ab": "correct" } },
+	"wa_undo.cpp":      { "verdict": "incorrect", "except": { "nohyphen": "correct" } },
+	"wa_ull.cpp":       { "verdict": "incorrect", "except": { "samples": "correct", "ab": "correct", "small": "correct" } },
+	"wa_mod.cpp":       { "verdict": "incorrect", "except": { "samples": "correct", "ab": "correct" } },
+	"wa_overflow.cpp":  { "verdict": "incorrect", "except": { "samples": "correct", "ab": "correct" } }
+}

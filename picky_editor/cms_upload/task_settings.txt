@@ -1,0 +1,57 @@
+CMS ADMIN PANEL SETTINGS — task "editor" (Picky Editor)
+=======================================================
+
+[Task page]
+Name (short name)        : editor
+Title                    : Picky Editor            (Persian alternative: ویرایشگر سخت‌گیر)
+Submission format        : editor.%l               (older CMS versions want a JSON list: ["editor.%l"])
+Primary statements       : ["fa"]                  (or ["en"]; only if the field exists)
+Score mode               : Use best among all submissions on each subtask   (value: max_subtask, IOI style)
+Feedback level           : Full                    (CMS 1.5+; older versions have no such field)
+Token mode               : Tokens disabled         (value: disabled)
+Max number of submissions / min interval : leave empty (or e.g. 50 submissions, 60 s interval)
+
+[Statements]
+Language code "en" -> statement.pdf
+Language code "fa" -> statement-fa.pdf
+
+[Attachments]
+attachments/editor.zip     (editor.h, grader.cpp, editor.cpp stub, compile_cpp.sh, run_cpp.sh, examples/01.in, examples/01.out)
+(optional) attachments/sample-01.in, attachments/sample-01.out
+
+[Dataset]  (edit the existing dataset, e.g. "Default")
+Time limit               : 1.5                     (seconds)
+Memory limit             : 256                     (MiB; if your panel asks for bytes: 268435456)
+Task type                : Batch
+  Compilation            : Submissions are compiled with a grader   (value: grader)
+  Input file name        : (empty)  -> stdin
+  Output file name       : (empty)  -> stdout
+  Output evaluation      : Outputs compared with white diff         (value: diff)
+Score type               : GroupMin
+Score type parameters    : (paste the single line from score_type.txt)
+[[0, "^00-[0-9]+$"], [5, "^01-[0-9]+$"], [10, "^(00|02)-[0-9]+$"], [20, "^(00|02|03)-[0-9]+$"], [30, "^04-[0-9]+$"], [35, "^(00|01|02|03|04|05)-[0-9]+$"]]
+
+[Managers]  (dataset page -> Add manager; names must be exact)
+grader.cpp   <- managers/grader.cpp
+editor.h     <- managers/editor.h
+(NO checker needed. Only if you switch "Output evaluation" to "Outputs are compared by a comparator",
+ also upload optional_checker/checker with the exact file name "checker".)
+
+[Testcases]  (dataset page -> Add multiple testcases)
+Archive                  : tests.zip   (flat: 00-01.in, 00-01.out, ..., 05-13.in, 05-13.out)
+Input file template      : *.in
+Output file template     : *.out
+Overwrite existing       : yes
+Public                   : yes (all 76) — IOI-style full feedback. Minimum: make 00-01 public.
+Expected number of testcases after import: 76
+
+[Subtasks] (codename prefix = subtask where the test was generated; smaller subtasks are included in larger ones)
+ 0 samples   0 pts  tests 00-*                               (1 test)
+ 1 ab        5 pts  tests 01-*                              (11 tests)  only a, b, -
+ 2 small    10 pts  tests 00-*, 02-*                        (17 tests)  sum n <= 300
+ 3 medium   20 pts  tests 00-*, 02-*, 03-*                  (34 tests)  sum n <= 20000
+ 4 nohyphen 30 pts  tests 04-*                              (17 tests)  no '-'
+ 5 full     35 pts  all tests                               (76 tests)
+
+[Languages]
+C++ only (the grader is C++). Recommended compiler flag set: CMS default for C++17 (g++ -O2 -std=gnu++17 -static).

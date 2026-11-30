@@ -1,0 +1,12 @@
+{
+    "name": "editor",
+    "code": "editor",
+    "title": "Picky Editor",
+    "type": "Batch",
+    "has_grader": true,
+    "java_enabled": false,
+    "python_enabled": false,
+    "time_limit": 1.5,
+    "memory_limit": 256,
+    "description": "Keep a square-free string under appends and deletions (ICPC 2026 Shenyang M, IOI-style subtasks)."
+}
